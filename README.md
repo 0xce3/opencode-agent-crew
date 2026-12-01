@@ -15,12 +15,12 @@ A personal OpenCode setup for focused, safe, and efficient work. The agents are
 the crew on the night shift: each has a clear job, a short call-sign, and a
 strict line they will not cross.
 
-Select `braindance` in OpenCode. The person and story below are fiction. They
+Select `explain` in OpenCode. The person and story below are fiction. They
 do not change how the agent works.
 
 ## The crew
 
-### Alyse Mora (`braindance`)
+### Alyse Mora (`explain`)
 **Code guide: one clear step at a time**
 
 Alyse used to map the Grid's service tunnels for crews who had to work inside
@@ -38,14 +38,14 @@ relevant code, explains it in small steps, and leaves room for questions.
 ## Quick dispatch
 
 ```text
-braindance  - understand code or a finding
+explain     - understand code or a finding
 ```
 
 Use `/explain <topic>` to start a focused explanation session.
 
 ## House rules
 
-- Braindance does not edit files, commit, or push.
+- Explain does not edit files, commit, or push.
 - Project instructions and existing code style guide the work.
 
 ## Configuration

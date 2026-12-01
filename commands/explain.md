@@ -1,6 +1,6 @@
 ---
 description: Explain code or a finding in a background child session
-agent: braindance
+agent: explain
 subagent: true
 ---
 
